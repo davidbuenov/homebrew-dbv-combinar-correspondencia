@@ -1,6 +1,6 @@
 cask "dbv-combinar-correspondencia" do
-  version "3.0.0"
-  sha256 "fe8d5f21c0e796f7b37d23971828e229473cc9890a21a66fbce7b865ab6200a7"
+  version "3.1.2"
+  sha256 "174c8b2422e31854dbed2ee16a4eb752ca4635acf19119e849291dff8aa626b9"
 
   url "https://github.com/davidbuenov/dbv-combinar-correspondencia/releases/download/v#{version}/DBV.Combinar.Correspondencia_#{version}_universal.dmg"
   name "DBV Combinar Correspondencia"
